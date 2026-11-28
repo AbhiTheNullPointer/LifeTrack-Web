@@ -8,6 +8,7 @@ const rootDir = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig(() => {
   return {
+    base: '/LifeTrack-Web/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
